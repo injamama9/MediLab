@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Medical Departments | Medilab Premium</title>
+  
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    :root {
+      --accent-gold: #c5a059;
+      --navy-blue: #0a2540;
+      --light-gray: #f4f7f6;
+    }
+
+    body { font-family: 'Poppins', sans-serif; background-color: #fff; color: #444; }
+    h1, h2, h3 { font-family: 'Playfair Display', serif; color: var(--navy-blue); }
+
+    /* --- Navbar --- */
+    .navbar { background: var(--navy-blue) !important; padding: 15px 0; }
+    .nav-link { font-weight: 500; transition: 0.3s; color: rgba(255,255,255,0.8) !important; }
+    .nav-link:hover, .nav-link.active { color: var(--accent-gold) !important; }
+
+    /* --- Page Header --- */
+    .page-title-area {
+      background: linear-gradient(rgba(10, 37, 64, 0.8), rgba(10, 37, 64, 0.8)), url('https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1920&q=80');
+      background-size: cover; background-position: center;
+      padding: 100px 0; text-align: center; color: white;
+    }
+    .page-title-area h1 { color: white !important; font-size: 3rem; margin-bottom: 10px; }
+
+    /* --- Departments Tabs --- */
+    .dept-container { padding: 80px 0; }
+    
+    .nav-pills .nav-link {
+      background: white;
+      color: var(--navy-blue);
+      border-radius: 0;
+      border-left: 4px solid transparent;
+      padding: 18px 25px;
+      font-weight: 600;
+      text-align: left;
+      margin-bottom: 5px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+      transition: all 0.3s;
+    }
+
+    .nav-pills .nav-link.active {
+      background: var(--light-gray);
+      color: var(--accent-gold);
+      border-left: 4px solid var(--accent-gold);
+      box-shadow: none;
+    }
+
+    .tab-content {
+      padding: 0 30px;
+      animation: fadeIn 0.6s ease-in-out;
+    }
+
+    .dept-img {
+      border-radius: 20px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+      margin-bottom: 30px;
+    }
+
+    .dept-title { position: relative; padding-bottom: 15px; margin-bottom: 25px; }
+    .dept-title::after {
+      content: '';
+      position: absolute; left: 0; bottom: 0;
+      width: 60px; height: 3px; background: var(--accent-gold);
+    }
+
+    .feature-list { list-style: none; padding: 0; }
+    .feature-list li { margin-bottom: 12px; display: flex; align-items: center; }
+    .feature-list li i { color: var(--accent-gold); margin-right: 12px; font-size: 1.2rem; }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* --- Footer --- */
+    footer { background: #05111d; color: white; padding: 80px 0 20px; }
+    footer a { color: #aaa; text-decoration: none; transition: 0.3s; }
+    footer a:hover { color: var(--accent-gold); }
+
+    @media (max-width: 768px) {
+        .nav-pills { margin-bottom: 40px; }
+        .tab-content { padding: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="Home.html">
+        <img src="https://clinicmaster.dexignzone.com/xhtml/medical/images/logo-white.svg" alt="logo" width="180">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav ms-auto align-items-center">
+          <li class="nav-item"><a class="nav-link" href="Home.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="About.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="Services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link active" href="Department.html">Departments</a></li>
+          <li class="nav-item"><a class="nav-link" href="Doctors.html">Doctors</a></li>
+          <li class="nav-item ms-lg-3">
+            <a href="Contact.html" class="btn btn-outline-warning rounded-pill px-4">Contact Us</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="page-title-area">
+    <div class="container">
+      <h1>Our Departments</h1>
+      <p class="opacity-75">World-class infrastructure meeting specialized medical care.</p>
+    </div>
+  </section>
+
+  <section class="dept-container">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4">
+          <div class="nav flex-column nav-pills" id="v-pills-tab" role="tablist">
+            <button class="nav-link active" data-bs-toggle="pill" data-bs-target="#cardiology" type="button">Cardiology</button>
+            <button class="nav-link" data-bs-toggle="pill" data-bs-target="#neurology" type="button">Neurology</button>
+            <button class="nav-link" data-bs-toggle="pill" data-bs-target="#pediatrics" type="button">Pediatrics</button>
+            <button class="nav-link" data-bs-toggle="pill" data-bs-target="#orthopedics" type="button">Orthopedics</button>
+            <button class="nav-link" data-bs-toggle="pill" data-bs-target="#eye-care" type="button">Eye Care</button>
+          </div>
+        </div>
+
+        <div class="col-lg-8">
+          <div class="tab-content" id="v-pills-tabContent">
+            
+            <div class="tab-pane fade show active" id="cardiology">
+              <img src="https://bootstrapmade.com/content/demo/Medilab/assets/img/departments-1.jpg" alt="Cardiology" class="dept-img">
+              <h3 class="dept-title">Cardiology Department</h3>
+              <p class="text-muted mb-4">Our cardiology department is equipped with state-of-the-art diagnostic technology to monitor and treat complex heart conditions. We focus on non-invasive procedures to ensure patient comfort and faster recovery.</p>
+              
+              <ul class="feature-list">
+                <li><i class="fa-solid fa-circle-check"></i> 24/7 Heart Emergency Care</li>
+                <li><i class="fa-solid fa-circle-check"></i> Advanced ECG & Echo Labs</li>
+                <li><i class="fa-solid fa-circle-check"></i> Personalized Hypertension Management</li>
+                <li><i class="fa-solid fa-circle-check"></i> Post-Cardiac Surgery Rehabilitation</li>
+              </ul>
+            </div>
+
+            <div class="tab-pane fade" id="neurology">
+              <img src="https://bootstrapmade.com/content/demo/Medilab/assets/img/departments-2.jpg" alt="Neurology" class="dept-img">
+              <h3 class="dept-title">Neurology Department</h3>
+              <p class="text-muted mb-4">Specializing in disorders of the nervous system, our neurologists provide expert diagnosis and treatment for strokes, epilepsy, and spinal cord injuries.</p>
+              <ul class="feature-list">
+                <li><i class="fa-solid fa-circle-check"></i> Specialized Stroke Unit</li>
+                <li><i class="fa-solid fa-circle-check"></i> Advanced EEG & Brain Mapping</li>
+                <li><i class="fa-solid fa-circle-check"></i> Chronic Headache Clinic</li>
+              </ul>
+            </div>
+
+            </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container text-center">
+      <div class="row gy-4">
+        <div class="col-md-4 text-md-start">
+          <h5 class="text-white mb-4">MEDILAB</h5>
+          <p class="small opacity-50">Providing accurate diagnostic solutions since 2010. Your health is our top priority.</p>
+        </div>
+        <div class="col-md-4">
+          <h5 class="text-white mb-4">Departments</h5>
+          <div class="d-flex flex-wrap justify-content-center gap-3">
+            <a href="#" class="small">Cardio</a>
+            <a href="#" class="small">Neuro</a>
+            <a href="#" class="small">Ortho</a>
+            <a href="#" class="small">Dental</a>
+          </div>
+        </div>
+        <div class="col-md-4 text-md-end">
+          <h5 class="text-white mb-4">Contact</h5>
+          <p class="small mb-0">104 Health Avenue, Bathinda</p>
+          <p class="small">+91 7739495175</p>
+        </div>
+      </div>
+      <hr class="mt-5 border-secondary">
+      <p class="mb-0 small opacity-50">&copy; 2026 Health Avenue Services. Luxury Medical Care.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

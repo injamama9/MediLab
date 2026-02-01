@@ -1,0 +1,87 @@
+html,
+body {
+  height: auto;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;  
+} 
+ 
+
+        .Wlc {
+          /* margin-top: 80px; */
+          margin-bottom: 20px;
+            text-align: start;
+            font-size: 300%;
+            margin-bottom: 20px;
+            color: #173a78;
+        }
+        .carousel-item img {
+          /* margin-top: 40px; */
+          padding-top: 90px;
+          height: 70vh;
+          width: 88%;
+          margin: 0 auto; 
+          display: block; 
+         }
+
+        .box1{
+          height: 60vh;
+          background-color: #0080ffda;
+          padding: 30px;
+        }
+        .icon-box {
+          margin-top: 30px;
+          height: 44vh;
+            background-color: #f9f9f9c5;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+
+        .icon-box i {
+            font-size: 3rem;
+            color: #ff9f00;
+        }
+
+        .btn-warning {
+            padding: 10px 20px;
+            font-size: 1.1rem;
+        }
+
+      
+        img {
+          max-width: 100%;
+          height: auto;
+      }
+      .about{
+        padding: 40px;
+       margin-top: 70px;
+       margin-bottom: 100px;
+      }
+      .A01{
+        height: 40vh;
+        margin: auto;
+        background-color:  rgba(128, 174, 255, 0.252);
+      }
+      .A01:hover{
+        background-color:  rgb(30, 103, 229);
+        color: white;
+      }
+      .nav-link{
+        margin-left: 30px;
+       color: black;
+        font-size: large;
+      }
+      #point{
+        text-align: center;
+        padding: 14px;
+        font-weight: bold;
+       margin-left: 600px;
+        background-color: #2b6ad7;
+       width: 18%;
+       border-radius: 12px;
+      }
+   .car{
+    /* margin-top: 20px; */
+   }
